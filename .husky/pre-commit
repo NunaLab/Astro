@@ -1,0 +1,2 @@
+# Auto-validate staged files before commit
+pnpm exec lint-staged

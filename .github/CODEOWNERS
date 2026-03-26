@@ -1,0 +1,19 @@
+# Code Owners for Astro Protocol
+# These users will be automatically requested for review on PRs
+
+# Default owners for everything
+* @munay
+
+# Smart contracts require careful review
+/astro-core/ @munay
+/astro-swap/contracts/ @munay
+/astro-launchpad/contracts/ @munay
+
+# Frontend
+/astro-swap/frontend/ @munay
+/astro-swap/sdk/ @munay
+/astro-launchpad/apps/ @munay
+
+# CI/CD and infrastructure
+/.github/ @munay
+/scripts/ @munay

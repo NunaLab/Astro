@@ -15,13 +15,14 @@
     "affected:test": "nx affected --target=test",
     "affected:lint": "nx affected --target=lint",
     "validate": "pnpm lint && pnpm typecheck && pnpm test",
-    "prepare": "husky || true"
+    "prepare": "husky"
   },
   "devDependencies": {
     "@nx/workspace": "^20.3.0",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
-    "nx": "^20.3.0"
+    "nx": "^20.3.0",
+    "prettier": "^3.8.1"
   },
   "lint-staged": {
     "astro-swap/frontend/src/**/*.{ts,tsx}": [
