@@ -1,0 +1,12 @@
+packages:
+  # astro-launchpad monorepo (ya tiene su propio workspace)
+  - "astro-launchpad"
+  - "astro-launchpad/apps/*"
+  - "astro-launchpad/packages/*"
+  - "astro-launchpad/backend/*"
+  - "astro-launchpad/contracts/*"
+
+  # astro-swap
+  - "astro-swap/frontend"
+  - "astro-swap/sdk"
+  - "astro-swap/indexer"

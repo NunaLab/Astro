@@ -1,0 +1,44 @@
+{
+  "name": "astro-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Astro Protocol - Monorepo for Core, Launchpad, and DEX",
+  "scripts": {
+    "build": "nx run-many --target=build --all",
+    "test": "nx run-many --target=test --all",
+    "lint": "nx run-many --target=lint --all",
+    "lint:fix": "nx run-many --target=lint --all -- --fix",
+    "typecheck": "nx run-many --target=typecheck --all",
+    "dev": "nx run-many --target=dev --all --parallel",
+    "graph": "nx graph",
+    "affected:build": "nx affected --target=build",
+    "affected:test": "nx affected --target=test",
+    "affected:lint": "nx affected --target=lint",
+    "validate": "pnpm lint && pnpm typecheck && pnpm test",
+    "prepare": "husky || true"
+  },
+  "devDependencies": {
+    "@nx/workspace": "^20.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.5.2",
+    "nx": "^20.3.0"
+  },
+  "lint-staged": {
+    "astro-swap/frontend/src/**/*.{ts,tsx}": [
+      "eslint --fix --max-warnings=0"
+    ],
+    "astro-swap/sdk/src/**/*.ts": [
+      "eslint --fix --max-warnings=0"
+    ],
+    "astro-launchpad/apps/web/src/**/*.{ts,tsx}": [
+      "eslint --fix --max-warnings=0"
+    ],
+    "*.{json,md}": [
+      "prettier --write"
+    ]
+  },
+  "packageManager": "pnpm@9.7.1",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

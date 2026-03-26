@@ -1,0 +1,44 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/mcp.json",
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@context7/mcp-server"],
+      "env": {}
+    },
+    "stellar": {
+      "command": "npx",
+      "args": ["-y", "@syronlabs/stellar-mcp"],
+      "env": {
+        "STELLAR_NETWORK": "testnet",
+        "STELLAR_RPC_URL": "https://soroban-testnet.stellar.org"
+      }
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "env": {}
+    },
+    "prisma": {
+      "command": "npx",
+      "args": ["-y", "prisma-mcp-server"],
+      "env": {}
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/munay/dev/Astro"
+      ],
+      "env": {}
+    }
+  }
+}
