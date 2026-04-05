@@ -14,6 +14,22 @@
         "STELLAR_RPC_URL": "https://soroban-testnet.stellar.org"
       }
     },
+    "stellar-analytics": {
+      "command": "npx",
+      "args": ["-y", "@kaankacar/stellar-analytics-mcp"],
+      "env": {
+        "STELLAR_NETWORK": "testnet",
+        "HORIZON_URL": "https://horizon-testnet.stellar.org",
+        "RPC_URL": "https://soroban-testnet.stellar.org"
+      }
+    },
+    "chronos-stellar": {
+      "command": "npx",
+      "args": ["-y", "@grandmastr/chronos-mcp"],
+      "env": {
+        "STELLAR_NETWORK": "testnet"
+      }
+    },
     "memory": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-memory"],
@@ -33,11 +49,7 @@
     },
     "filesystem": {
       "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-filesystem",
-        "/Users/munay/dev/Astro"
-      ],
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/munay/dev/Astro"],
       "env": {}
     }
   }
