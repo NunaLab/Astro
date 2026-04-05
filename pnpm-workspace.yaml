@@ -1,4 +1,7 @@
 packages:
+  # Shared packages (NEW - consolidated types and utils)
+  - "packages/*"
+
   # astro-launchpad monorepo (ya tiene su propio workspace)
   - "astro-launchpad"
   - "astro-launchpad/apps/*"

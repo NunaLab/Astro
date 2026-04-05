@@ -1,0 +1,14 @@
+{
+  "name": "@astro/typescript-config",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./base.json": "./base.json",
+    "./react.json": "./react.json",
+    "./next.json": "./next.json",
+    "./node.json": "./node.json"
+  },
+  "files": [
+    "*.json"
+  ]
+}

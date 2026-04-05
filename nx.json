@@ -2,7 +2,7 @@
   "$schema": "./node_modules/nx/schemas/nx-schema.json",
   "extends": "nx/presets/npm.json",
   "defaultBase": "main",
-  "parallel": 3,
+  "parallel": 4,
   "cacheDirectory": ".nx/cache",
   "namedInputs": {
     "default": ["{projectRoot}/**/*", "sharedGlobals"],
@@ -18,7 +18,10 @@
     "sharedGlobals": [
       "{workspaceRoot}/.env",
       "{workspaceRoot}/.env.*local",
-      "{workspaceRoot}/VERSIONS.md"
+      "{workspaceRoot}/VERSIONS.md",
+      "{workspaceRoot}/packages/shared/**/*",
+      "{workspaceRoot}/packages/eslint-config/**/*",
+      "{workspaceRoot}/packages/typescript-config/**/*"
     ]
   },
   "targetDefaults": {

@@ -3,6 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Astro Protocol - Monorepo for Core, Launchpad, and DEX",
+  "pnpm": {
+    "overrides": {
+      "@types/react": "^18.2.48",
+      "@types/react-dom": "^18.2.18"
+    }
+  },
   "scripts": {
     "build": "nx run-many --target=build --all",
     "test": "nx run-many --target=test --all",

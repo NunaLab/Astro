@@ -1,0 +1,24 @@
+{
+  "name": "@astro/eslint-config",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./base": "./base.mjs",
+    "./react": "./react.mjs",
+    "./next": "./next.mjs",
+    "./node": "./node.mjs"
+  },
+  "files": [
+    "*.mjs"
+  ],
+  "peerDependencies": {
+    "eslint": ">=8.0.0",
+    "typescript": ">=5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
+  }
+}
