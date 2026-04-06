@@ -93,3 +93,7 @@ update-gitignore.sh
 .credentials.local
 .credentials
 *.credentials
+
+# SSH keys
+*.key
+*.pub
