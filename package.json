@@ -24,7 +24,7 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@nx/workspace": "^20.3.0",
+    "@nx/workspace": "^22.6.5",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
     "nx": "^20.3.0",
