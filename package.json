@@ -27,7 +27,7 @@
     "@nx/workspace": "^20.3.0",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
-    "nx": "^20.3.0",
+    "nx": "^22.6.5",
     "prettier": "^3.8.1"
   },
   "lint-staged": {
