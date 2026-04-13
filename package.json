@@ -28,7 +28,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
     "nx": "^20.3.0",
-    "prettier": "^3.8.1"
+    "prettier": "^3.8.2"
   },
   "lint-staged": {
     "astro-swap/frontend/src/**/*.{ts,tsx}": [
